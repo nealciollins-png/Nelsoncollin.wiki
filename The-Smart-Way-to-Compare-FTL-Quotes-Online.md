@@ -11,7 +11,7 @@ FTL, or Full Truckload, refers to the transport of goods that fill an entire tru
 An FTL quote outlines the cost of hiring a truck for such a delivery, taking into account distance, fuel, vehicle type, freight class, pickup and delivery locations, and any additional services required.
 
 Why Compare FTL Quotes Online?
-In the past, and not that long ago, getting an FTL shipping quote meant calling freight companies and then either waiting for them to email you back or having to fax the consignment details over. Today, comparing  [FTL Quotes Online](https://www.couriersandfreight.com.au/road-freight-services/full-truck-load-ftl-services ?utm_source=Github&utm_medium=referral&utm_campaign=outreach    ) is faster, highly transparent, and gives businesses access to a wider range of freight providers.
+In the past, and not that long ago, getting an FTL shipping quote meant calling freight companies and then either waiting for them to email you back or having to fax the consignment details over. Today, comparing  <a href="https://www.couriersandfreight.com.au/road-freight-services/full-truck-load-ftl-services%20?utm_source=Github&utm_medium=referral&utm_campaign=outreach">FTL Quotes Online</a> is faster, highly transparent, and gives businesses access to a wider range of freight providers.
 
 Here are a few highlights that indicate its time to jump ship:  
 
@@ -71,7 +71,7 @@ Spend more time on customer service, sales and operations
 
 Final Thoughts
 
-Assessing [FTL Quotes Online](https://www.couriersandfreight.com.au/road-freight-services/full-truck-load-ftl-services ?utm_source=Github&utm_medium=referral&utm_campaign=outreach    ) is one of the smartest decisions any company that relies on freight can make. You will save time and money, as well as have greater visibility and options for your supply chain. Instead of chasing quotes in the traditional ways, you can take advantage of modern freight platforms that have taken into account the needs of today’s businesses.
+Assessing <a href="https://www.couriersandfreight.com.au/road-freight-services/full-truck-load-ftl-services%20?utm_source=Github&utm_medium=referral&utm_campaign=outreach">FTL Quotes Online</a> is one of the smartest decisions any company that relies on freight can make. You will save time and money, as well as have greater visibility and options for your supply chain. Instead of chasing quotes in the traditional ways, you can take advantage of modern freight platforms that have taken into account the needs of today’s businesses.
 
  You can establish a reliable FTL partner that meets all of your needs and still do so without exceeding your freight budget. With the proper freight tools and a little effort, you are on your way to being successful at getting a competitive rate for full truckload shipments.
 
